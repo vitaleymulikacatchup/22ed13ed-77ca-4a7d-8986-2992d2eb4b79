@@ -17,19 +17,19 @@ export default function App() {
       navItems={[
         {
           name: "Home",
-          id: "hero",
+          href: "#hero",
         },
         {
           name: "About",
-          id: "about",
+          href: "#about",
         },
         {
           name: "Services",
-          id: "features",
+          href: "#features",
         },
         {
           name: "Stories",
-          id: "testimonials",
+          href: "#testimonials",
         },
       ]}
       ctaButton={{
