@@ -16,26 +16,16 @@ export default function App() {
       logo="PawsHome"
       navItems={[
         {
-          name: "Home",
-          id: "hero",
-        },
+          name: "Home",          href: "#hero"},
         {
-          name: "About",
-          id: "about",
-        },
+          name: "About",          href: "#about"},
         {
-          name: "Services",
-          id: "features",
-        },
+          name: "Services",          href: "#features"},
         {
-          name: "Stories",
-          id: "testimonials",
-        },
+          name: "Stories",          href: "#testimonials"},
       ]}
       ctaButton={{
-        text: "Adopt Now",
-        href: "#contact",
-      }}
+        text: "Adopt Now",        href: "#contact"}}
     />
   </div>
 
@@ -45,13 +35,9 @@ export default function App() {
       title="Give a Second Chance to a Furry Friend"
       description="Our shelter is dedicated to providing love, care, and a safe transition for pets waiting for their forever families."
       primaryButton={{
-        text: "View Available Pets",
-        href: "#features",
-      }}
+        text: "View Available Pets",        href: "#features"}}
       secondaryButton={{
-        text: "How to Adopt",
-        href: "#about",
-      }}
+        text: "How to Adopt",        href: "#about"}}
       imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=w95y5x"
     />
   </div>
@@ -62,9 +48,7 @@ export default function App() {
       title="More Than Just a Shelter"
       description="At PawsHome, we believe every animal deserves a loving life. We provide veterinary care, social training, and rehabilitation services to ensure every pet is ready for its permanent home."
       primaryButton={{
-        text: "Volunteer With Us",
-        href: "#contact",
-      }}
+        text: "Volunteer With Us",        href: "#contact"}}
       imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=5bd7sn"
     />
   </div>
@@ -76,20 +60,11 @@ export default function App() {
       description="We offer comprehensive support to ensure each animal is prepared to integrate seamlessly into a loving family home."
       items={[
         {
-          title: "Comprehensive Veterinary Care",
-          description: "Full wellness exams, vaccinations, and spay/neuter services for every pet.",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=vk7zvi",
-        },
+          title: "Comprehensive Veterinary Care",          description: "Full wellness exams, vaccinations, and spay/neuter services for every pet.",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=vk7zvi"},
         {
-          title: "Enrichment and Play",
-          description: "Structured daily playtime and social activities to keep pets happy.",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=xwqfn6",
-        },
+          title: "Enrichment and Play",          description: "Structured daily playtime and social activities to keep pets happy.",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=xwqfn6"},
         {
-          title: "Socialization and Training",
-          description: "Positive reinforcement techniques for well-behaved, confident animals.",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=2adq0c",
-        },
+          title: "Socialization and Training",          description: "Positive reinforcement techniques for well-behaved, confident animals.",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=2adq0c"},
       ]}
     />
   </div>
@@ -101,17 +76,11 @@ export default function App() {
       description="Your support creates tangible changes in the lives of shelter animals across our community."
       metrics={[
         {
-          value: "1,200+",
-          description: "Pets Adopted Annually",
-        },
+          value: "1,200+",          description: "Pets Adopted Annually"},
         {
-          value: "300+",
-          description: "Active Volunteers",
-        },
+          value: "300+",          description: "Active Volunteers"},
         {
-          value: "98%",
-          description: "Successful Adoptions",
-        },
+          value: "98%",          description: "Successful Adoptions"},
       ]}
     />
   </div>
@@ -123,50 +92,15 @@ export default function App() {
       description="Read stories from families who found their perfect companions through our adoption program."
       testimonials={[
         {
-          tag: "Success",
-          title: "Best Decision Ever",
-          quote: "Our rescue dog changed our lives, he's so happy and loving.",
-          name: "Sarah Miller",
-          date: "Oct 2023",
-          avatarImageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=3azzj5",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=fq4jor",
-        },
+          tag: "Success",          title: "Best Decision Ever",          quote: "Our rescue dog changed our lives, he's so happy and loving.",          name: "Sarah Miller",          date: "Oct 2023",          avatarImageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=3azzj5",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=fq4jor"},
         {
-          tag: "Rescue",
-          title: "So Grateful",
-          quote: "The team at PawsHome made the adoption process seamless and supportive.",
-          name: "James Chen",
-          date: "Nov 2023",
-          avatarImageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=baggb9",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=fngzkw",
-        },
+          tag: "Rescue",          title: "So Grateful",          quote: "The team at PawsHome made the adoption process seamless and supportive.",          name: "James Chen",          date: "Nov 2023",          avatarImageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=baggb9",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=fngzkw"},
         {
-          tag: "Companion",
-          title: "Perfect Match",
-          quote: "We found our best friend here, she's brought so much joy home.",
-          name: "Elena Rodriguez",
-          date: "Dec 2023",
-          avatarImageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=epbipo",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=t1unzp",
-        },
+          tag: "Companion",          title: "Perfect Match",          quote: "We found our best friend here, she's brought so much joy home.",          name: "Elena Rodriguez",          date: "Dec 2023",          avatarImageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=epbipo",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=t1unzp"},
         {
-          tag: "Happy",
-          title: "A Great Shelter",
-          quote: "Highly recommend PawsHome for anyone looking to adopt a pet.",
-          name: "Marcus Kim",
-          date: "Jan 2024",
-          avatarImageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=zjvzam",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=zqlvty",
-        },
+          tag: "Happy",          title: "A Great Shelter",          quote: "Highly recommend PawsHome for anyone looking to adopt a pet.",          name: "Marcus Kim",          date: "Jan 2024",          avatarImageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=zjvzam",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=zqlvty"},
         {
-          tag: "Adopted",
-          title: "Full of Love",
-          quote: "So thankful for the care and effort provided by this wonderful shelter.",
-          name: "Chloe Bennett",
-          date: "Feb 2024",
-          avatarImageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=e40fry",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=dyse9j",
-        },
+          tag: "Adopted",          title: "Full of Love",          quote: "So thankful for the care and effort provided by this wonderful shelter.",          name: "Chloe Bennett",          date: "Feb 2024",          avatarImageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=e40fry",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=dyse9j"},
       ]}
     />
   </div>
@@ -178,17 +112,11 @@ export default function App() {
       description="Have questions about our process? We're here to guide you through adoption."
       items={[
         {
-          question: "What is the adoption fee?",
-          answer: "Adoption fees cover spay/neuter, microchipping, and initial health checks.",
-        },
+          question: "What is the adoption fee?",          answer: "Adoption fees cover spay/neuter, microchipping, and initial health checks."},
         {
-          question: "Can I return a pet?",
-          answer: "We offer a lifelong support guarantee for all our adopted pets.",
-        },
+          question: "Can I return a pet?",          answer: "We offer a lifelong support guarantee for all our adopted pets."},
         {
-          question: "How long is the process?",
-          answer: "The application process usually takes 2-3 days for approval.",
-        },
+          question: "How long is the process?",          answer: "The application process usually takes 2-3 days for approval."},
       ]}
       imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=y6w97v"
     />
@@ -199,13 +127,9 @@ export default function App() {
       tag="Join Us"
       text="Are you ready to welcome a new member to your family? Visit us today or sign up to get notified of new arrivals."
       primaryButton={{
-        text: "Contact Us",
-        href: "#contact",
-      }}
+        text: "Contact Us",        href: "#contact"}}
       secondaryButton={{
-        text: "Browse Gallery",
-        href: "#hero",
-      }}
+        text: "Browse Gallery",        href: "#hero"}}
     />
   </div>
 
@@ -214,46 +138,30 @@ export default function App() {
       brand="PawsHome"
       columns={[
         {
-          title: "Navigation",
-          items: [
+          title: "Navigation",          items: [
             {
-              label: "Adopt",
-              href: "#hero",
-            },
+              label: "Adopt",              href: "#hero"},
             {
-              label: "About",
-              href: "#about",
-            },
+              label: "About",              href: "#about"},
             {
-              label: "Donate",
-              href: "#",
-            },
+              label: "Donate",              href: "#"},
           ],
         },
         {
-          title: "Legal",
-          items: [
+          title: "Legal",          items: [
             {
-              label: "Privacy",
-              href: "#",
-            },
+              label: "Privacy",              href: "#"},
             {
-              label: "Terms",
-              href: "#",
-            },
+              label: "Terms",              href: "#"},
           ],
         },
       ]}
       copyright="© 2024 PawsHome Shelter. All rights reserved."
       links={[
         {
-          label: "Twitter",
-          href: "#",
-        },
+          label: "Twitter",          href: "#"},
         {
-          label: "Instagram",
-          href: "#",
-        },
+          label: "Instagram",          href: "#"},
       ]}
     />
   </div>
